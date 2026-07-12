@@ -1,0 +1,6 @@
+[submodule "dbt-study"]
+	path = dbt-study
+	url = https://github.com/eiryplus/dbt-study.git
+[submodule "airflow-study"]
+	path = airflow-study
+	url = https://github.com/eiryplus/airflow-study.git
